@@ -7,13 +7,11 @@ const Login = () => {
   const navigate = useNavigate();
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
-  console.log(username, password);
 
   const handleSignIn = async () => {
     try {
       const data = await PostLogin({ username, password });
       localStorage.setItem("token", data.data.token);
-      console.log(data);
       toast.success("Login succesfully");
       navigate("/");
       setInterval(() => window.location.reload(), [1500])

@@ -17,11 +17,9 @@ const Card = ({ product }) => {
       <div className="grid grid-cols-2 xs:grid-cols-3 xl:grid-cols-4 gap-10">
         {Array.isArray(product) &&
           product.map((product, i) => {
-            console.log(wishlist, product?.id);
             const isWishlist = wishlist.length
               ? wishlist?.find((item) => product.id == item.id)
               : null;
-            console.log(isWishlist);
             return (
               <div key={product?.id} className="!h-[480px]">
                 <div className="h-[311px] md:h-[476px] w-full rounded-lg">

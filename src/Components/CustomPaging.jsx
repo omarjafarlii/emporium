@@ -8,7 +8,6 @@ import { FreeMode, Navigation, Thumbs } from "swiper/modules";
 
 export default function App( {detProduct} ) {
   const [thumbsSwiper, setThumbsSwiper] = useState(null);
-  console.log(detProduct);
   
 
   return (

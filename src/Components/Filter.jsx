@@ -29,8 +29,6 @@ const Filter = ({flagFilter, setFlagFilter}) => {
       currentPage != 1 ? currentPage : undefined,
       query
     );
-    console.log(data);
-
     setTotalProducts(data?.meta?.totalProducts);
     setCurrentPage(data?.meta?.currentPage);
     setTotalPages(data?.meta?.totalPages);

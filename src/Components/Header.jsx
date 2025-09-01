@@ -23,7 +23,6 @@ const Header = () => {
 
   const basket = useSelector((state) => state.basket.flag)
   const token = localStorage.getItem("token");
-  console.log(token);
   
 
   useEffect(() => {
@@ -58,10 +57,8 @@ const Header = () => {
     getData();
   }, [value]);
 
-  console.log(search);
 
   const wishlist = useSelector((store) => store.wishlist.item);
-  console.log(wishlist);
 
   const handleClickLogout = () => {
     localStorage.removeItem("token")

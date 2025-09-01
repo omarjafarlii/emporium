@@ -24,7 +24,6 @@ const Collection = () => {
   const [selectedColors, setSelectedColors] = useState([]);
   const [selectedSizes, setSelectedSizes] = useState([]);
   const [brandsFilter, setBrandsFilter] = useState()
-  console.log(brandsFilter);
 
   const navigate = useNavigate();
   const { pathname } = useLocation();
@@ -35,7 +34,6 @@ const Collection = () => {
       currentPage != 1 ? currentPage : undefined,
       query
     );
-    console.log(data);
 
     setTotalProducts(data?.meta?.totalProducts);
     setCurrentPage(data?.meta?.currentPage);

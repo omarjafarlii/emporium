@@ -7,7 +7,6 @@ import Collection from "./Collection";
 const CategoryPage = () => {
   const { id } = useParams();
   const [products, setProducts] = useState();
-  console.log(id);
 
   useEffect(() => {
     const getData = async () => {
@@ -19,7 +18,6 @@ const CategoryPage = () => {
     };
     getData();
   }, [id]);
-  console.log(products?.data)
 
   function imageGender() {
     if (id === "1") {
@@ -262,7 +260,6 @@ const CategoryPage = () => {
     }
   }
 
-  console.log(products?.data);
 
   return (
     <div className="wrapper mx-auto mt-5 md:relative font-[Montserrat]">

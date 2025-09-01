@@ -10,7 +10,6 @@ import { remove } from "../Service/wishlist.slice";
 
 const WishList = () => {
   const wishlist = useSelector((store) => store.wishlist.item);
-  console.log(wishlist);
   const dispatch = useDispatch()
 
   return (

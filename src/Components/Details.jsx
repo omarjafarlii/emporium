@@ -26,8 +26,6 @@ const Details = () => {
   const [selectedsize, setSelectedsize] = useState(null);
   const [selectedcolor, setSelectedcolor] = useState(null);
   const [basketProduct, setBasketProduct] = useState([]);
-  console.log(selectedsize);
-  console.log(selectedcolor);
   
   const [flag, setFlag] = useState(false);
   const [flag2, setFlag2] = useState(false);
@@ -86,9 +84,6 @@ const Details = () => {
     }
     getData()
   }, [])
-    
-  console.log(detProduct);
-  console.log(recommended);
 
   const colorMap = {
     YELLOW: "#FFFF00",

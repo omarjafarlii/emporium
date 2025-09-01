@@ -43,7 +43,6 @@ const Sebet = ({ flag3, setFlag3 }) => {
     dispatch(toggle())
   };
 
-  console.log(basketProduct);
 
   return (
     <div

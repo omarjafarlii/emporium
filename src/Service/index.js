@@ -28,7 +28,6 @@ export const getProductsDetail = async (id) => {
 };
 
 export const getSubProducts = async (id, page = null, query) => {
-  console.log(query);
   
   const url = page
     ? `https://ecommerce.ibradev.me/products/all?subcategoryId=${id}&page=${page}?${query}`

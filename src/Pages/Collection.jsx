@@ -5,7 +5,7 @@ import Card from "../Components/Card";
 import { FaAngleLeft, FaAngleRight } from "react-icons/fa";
 import { IoFilter } from "react-icons/io5";
 import { IoIosArrowDown, IoIosArrowUp } from "react-icons/io";
-import Filter from "../Components/filter";
+import Filter from "../Components/Filter";
 import { BsBox2, BsBoxSeam } from "react-icons/bs";
 
 const Collection = () => {

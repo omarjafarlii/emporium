@@ -202,12 +202,12 @@ const Filter = ({flagFilter, setFlagFilter}) => {
                           flagbrands ? "max-h-[450px] opacity-100" : "max-h-0 opacity-0"
                         }`}
                       >
-                        {brandsFilter?.map((brand, brandi) => <li className="py-2 flex items-center gap-2 cursor-pointer  text-black">
+                        {brandsFilter?.map((brand, brandi) => <li key={brandi} className="py-2 flex items-center gap-2 cursor-pointer  text-black">
                           <input
                             type="checkbox"
                             name={brand.id}
-                            checked={selectedBrand === `${brand.id}`}
-                            onClick={() => toggleBrand(`${brand.id}`)}
+                            checked={selectedBrand.includes(String(brand.id))} // Dizi içinde kontrol edin
+                            onChange={() => toggleBrand(`${brand.id}`)}
                             id={brand.id}
                             className="w-[18px] h-[18px] font-bold"
                           />
@@ -269,8 +269,8 @@ const Filter = ({flagFilter, setFlagFilter}) => {
                             type="checkbox"
                             name="S"
                             id="S"
-                            checked={setSelectedSizes === "S"}
-                            onClick={() => toggleSize("S")}
+                            checked={selectedSizes.includes("S")}
+                            onChange={() => toggleSize("S")}
                             className="w-[18px] h-[18px] font-bold"
                           />
                           <label htmlFor="S">
@@ -281,8 +281,8 @@ const Filter = ({flagFilter, setFlagFilter}) => {
                           <input
                             type="checkbox"
                             name="M"
-                            checked={setSelectedSizes === "M"}
-                            onClick={() => toggleSize("M")}
+                            checked={selectedSizes.includes("M")}
+                            onChange={() => toggleSize("M")}
                             id="M"
                             className="w-[18px] h-[18px] font-bold"
                           />
@@ -294,8 +294,8 @@ const Filter = ({flagFilter, setFlagFilter}) => {
                           <input
                             type="checkbox"
                             name="L"
-                            checked={setSelectedSizes === "L"}
-                            onClick={() => toggleSize("L")}
+                            checked={selectedSizes.includes("L")}
+                            onChange={() => toggleSize("L")}
                             id="L"
                             className="w-[18px] h-[18px] font-bold"
                           />
@@ -307,8 +307,8 @@ const Filter = ({flagFilter, setFlagFilter}) => {
                           <input
                             type="checkbox"
                             name="XL"
-                            checked={setSelectedSizes === "XL"}
-                            onClick={() => toggleSize("XL")}
+                            checked={selectedSizes.includes("XL")}
+                            onChange={() => toggleSize("Xl")}
                             id="XL"
                             className="w-[18px] h-[18px] font-bold"
                           />
@@ -321,8 +321,8 @@ const Filter = ({flagFilter, setFlagFilter}) => {
                             type="checkbox"
                             name="XXL"
                             id="XXL"
-                            checked={setSelectedSizes === "XXL"}
-                            onClick={() => toggleSize("XXL")}
+                            checked={selectedSizes.includes("XXL")}
+                            onChange={() => toggleSize("XXL")}
                             className="w-[18px] h-[18px] font-bold"
                           />
                           <label htmlFor="XXL">

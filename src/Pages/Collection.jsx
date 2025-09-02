@@ -232,7 +232,7 @@ const Collection = () => {
                   flagbrands ? "max-h-[450px] opacity-100" : "max-h-0 opacity-0"
                 }`}
               >
-                {brandsFilter?.map((brand, brandi) => <li className="py-2 flex items-center gap-2 cursor-pointer  text-black">
+                {brandsFilter?.map((brand, brandi) => <li key={brandi} className="py-2 flex items-center gap-2 cursor-pointer  text-black">
                   <input
                     type="checkbox"
                     name={brand.id}
